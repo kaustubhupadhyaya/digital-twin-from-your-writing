@@ -1,4 +1,4 @@
-# digital-profile-creator
+# digital-twin-from-your-writing
 
 A small, local pipeline for turning a folder of first-person writing into an
 evidence-grounded digital profile. It ingests Markdown, TXT, and JSONL, builds
